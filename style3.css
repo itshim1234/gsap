@@ -1,0 +1,41 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: gilroy;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+#page1 {
+  width: 100%;
+  height: 100%;
+  background-color: aquamarine;
+}
+
+#page2 {
+  width: 100%;
+  height: 100%;
+  background-color: rgb(136, 161, 152);
+  padding: 20px 0;
+}
+#page3 {
+  width: 100%;
+  height: 100%;
+  background-color: rgb(198, 153, 204);
+}
+
+#page2 h1 {
+  font-size: 40vw;
+  font-weight: 500;
+  position: relative;
+  background-color: rgb(47, 93, 161);
+  padding: 5px;
+}
+body {
+  overflow-x: hidden;
+}
